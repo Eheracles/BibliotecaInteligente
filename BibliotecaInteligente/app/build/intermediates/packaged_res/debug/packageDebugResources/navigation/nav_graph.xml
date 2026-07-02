@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.grupo.biblioteca.ui.home.HomeFragment"
+        android:label="Inicio" />
+
+    <fragment android:id="@+id/buscarFragment"
+        android:name="com.grupo.biblioteca.ui.buscar.BuscarFragment"
+        android:label="Buscar" />
+
+    <fragment android:id="@+id/bibliotecaFragment"
+        android:name="com.grupo.biblioteca.ui.biblioteca.BibliotecaFragment"
+        android:label="Mi Biblioteca" />
+
+    <fragment android:id="@+id/perfilFragment"
+        android:name="com.grupo.biblioteca.ui.perfil.PerfilFragment"
+        android:label="Perfil" />
+
+    <fragment
+        android:id="@+id/agregarLibroApiFragment"
+        android:name="com.grupo.biblioteca.ui.buscar.AgregarLibroApiFragment"
+        android:label="Agregar Libro" />
+
+    <fragment
+        android:id="@+id/detalleLibroFragment"
+        android:name="com.grupo.biblioteca.ui.detalle.DetalleLibroFragment"
+        android:label="Detalle" />
+</navigation>

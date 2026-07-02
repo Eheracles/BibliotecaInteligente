@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_fragment_agregar_libro_api.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_agregar_libro_api.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_fragment_detalle_libro.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_detalle_libro.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/drawable_circle_stock_dot.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/drawable/circle_stock_dot.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/navigation_nav_graph.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/drawable_bg_badge_stock.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/drawable/bg_badge_stock.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_fragment_home.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/color_bottom_nav_color.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_activity_register.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_fragment_biblioteca.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_biblioteca.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_fragment_buscar.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_buscar.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/drawable_bg_chip_categoria.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/drawable/bg_chip_categoria.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_item_libro_buscar.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/item_libro_buscar.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/drawable_circle_decorativo.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/drawable/circle_decorativo.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/drawable_progress_bar_lectura.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/drawable/progress_bar_lectura.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_fragment_perfil.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_perfil.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_activity_login.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_activity_main.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_item_resena.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/item_resena.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-debug-62:/layout_item_libro_biblioteca.xml.flat",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/item_libro_biblioteca.xml"
+    }
+]

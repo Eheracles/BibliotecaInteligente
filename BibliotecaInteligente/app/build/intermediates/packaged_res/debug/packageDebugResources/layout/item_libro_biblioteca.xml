@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="6dp"
+    app:cardElevation="0dp"
+    app:cardCornerRadius="18dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:strokeWidth="1dp"
+    app:strokeColor="#EDEAF6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp">
+
+        <!-- "Portada" del libro -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="58dp"
+            android:layout_height="82dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#EFEBFC"
+            app:strokeWidth="0dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="📘"
+                android:textSize="24sp"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Contenido principal -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="14dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_titulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="15.5sp"
+                android:textColor="#1A1A2E"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginBottom="2dp"/>
+
+            <TextView
+                android:id="@+id/tv_autor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="#9494A8"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Fila: categoría (chip) + calificación -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tv_categoria"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#6C5CE7"
+                    android:background="@drawable/bg_chip_categoria"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"/>
+
+                <TextView
+                    android:id="@+id/tv_calificacion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:textSize="12.5sp"
+                    android:textColor="#F5A623"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+            <!-- Progreso de lectura -->
+            <TextView
+                android:id="@+id/tv_paginas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="11.5sp"
+                android:textColor="#9494A8"
+                android:layout_marginBottom="4dp"/>
+
+            <ProgressBar
+                android:id="@+id/progress_paginas"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:progressDrawable="@drawable/progress_bar_lectura"
+                android:max="100"
+                android:layout_marginBottom="10dp"
+                android:visibility="gone"/>
+
+            <!-- Acciones -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_cambiar_estado"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    android:layout_marginEnd="6dp"
+                    android:text="Cambiar estado"
+                    android:textSize="11.5sp"
+                    android:textAllCaps="false"
+                    android:textColor="#6C5CE7"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:paddingHorizontal="12dp"
+                    app:cornerRadius="10dp"
+                    app:strokeColor="#D9D2F5"
+                    app:strokeWidth="1.2dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_calificar"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:layout_marginEnd="6dp"
+                    android:text="⭐"
+                    android:textSize="13sp"
+                    android:insetLeft="0dp"
+                    android:insetRight="0dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:padding="0dp"
+                    app:cornerRadius="10dp"
+                    app:strokeColor="#F5E1B8"
+                    app:strokeWidth="1.2dp"
+                    app:backgroundTint="#FFF9EE"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_eliminar"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:text="🗑"
+                    android:textSize="13sp"
+                    android:insetLeft="0dp"
+                    android:insetRight="0dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:padding="0dp"
+                    app:cornerRadius="10dp"
+                    app:strokeColor="#F9CFD4"
+                    app:strokeWidth="1.2dp"
+                    app:backgroundTint="#FFF3F4"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

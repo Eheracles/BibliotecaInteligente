@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "691718950875",
+    "project_id": "proyectnew-10d92",
+    "storage_bucket": "proyectnew-10d92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691718950875:android:3825936206bb60bb9161fe",
+        "android_client_info": {
+          "package_name": "com.grupo.biblioteca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCei34am-BkzX0ERr99g0vshDaAY5U12rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

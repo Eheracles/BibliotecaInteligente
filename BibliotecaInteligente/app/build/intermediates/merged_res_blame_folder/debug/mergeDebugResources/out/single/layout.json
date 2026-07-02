@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/activity_main.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/item_resena.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/item_resena.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/item_libro_buscar.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/item_libro_buscar.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/fragment_biblioteca.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_biblioteca.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/activity_register.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/fragment_buscar.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_buscar.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/fragment_detalle_libro.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_detalle_libro.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/activity_login.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/fragment_agregar_libro_api.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_agregar_libro_api.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/fragment_perfil.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_perfil.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/fragment_home.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.grupo.biblioteca.app-mergeDebugResources-61:/layout/item_libro_biblioteca.xml",
+        "source": "com.grupo.biblioteca.app-main-64:/layout/item_libro_biblioteca.xml"
+    }
+]
